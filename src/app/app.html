@@ -1,0 +1,11 @@
+<!-- Вынести навишацию в компонент -->
+<nav class="nav flex gap-20 p-5">
+   <a routerLink="/" routerLinkActive="active" [routerLinkActiveOptions]="{ exact: true }">
+      Home
+   </a>
+
+   <a routerLink="/movies" routerLinkActive="active" [routerLinkActiveOptions]="{ exact: true }">
+      Movies
+   </a>
+</nav>
+<section class=" flex p-5"><router-outlet></router-outlet></section>
